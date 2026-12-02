@@ -1,5 +1,5 @@
 name: Tibber Bridge Broker
-version: "0.1.0"
+version: "0.1.1"
 slug: tibber_bridge_broker
 description: >-
   Minimal anonymous TLS MQTT broker so an offline Tibber Pulse IR bridge stays
